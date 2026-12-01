@@ -708,6 +708,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [cxpak](https://github.com/Barnett-Studios/cxpak) - Rust plugin and MCP server that builds a dependency graph and packs task context.
 - [ejentum-mcp](https://github.com/ejentum/ejentum-mcp) - MCP server for the Ejentum reasoning API.
 - [immich-photo-manager](https://github.com/drolosoft/immich-photo-manager) - MCP server and plugin for searching and sorting a self-hosted Immich photo library.
+- [Kite](https://kite.new) - Hosted MCP server for a design canvas where agents draw editable frames and components.
 - [lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp) - MCP server for Korean public data such as addresses and business numbers.
 - [lazymac/mcp](https://github.com/lazymac2x/lazymac-mcp) - MCP server that exposes a set of developer APIs as tools.
 - [leapfrog-mcp](https://github.com/anthonybono21-cloud/leapfrog) - Browser MCP server that runs many isolated browser sessions in parallel.
