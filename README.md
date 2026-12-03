@@ -1068,6 +1068,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [cctally](https://github.com/omrikais/cctally) - Tracks Pro and Max plan limits with trends.
 - [ccusage](https://github.com/ccusage/ccusage) - CLI that reports token use and cost from local session logs.
 - [Claude / Codex Usage Dashboard](https://github.com/frankchiu-dev/claude-codex-usage-dashboard) - Local Windows view of Claude Code and Codex plan limits.
+- [Claude Code Resets](https://claude-reset.com/) - Tracks public Claude Code quota resets and links to the announcements.
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) - Terminal monitor of usage with predictions and warnings.
 - [claude-context-optimizer](https://github.com/egorfedorov/claude-context-optimizer) - Finds wasted context and tracks token use with heatmaps.
 - [claude-cost-optimizer](https://github.com/Sagargupta16/claude-cost-optimizer) - Cost-saving skill, guides and budget hooks for Claude Code.
