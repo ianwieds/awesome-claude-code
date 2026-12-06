@@ -191,6 +191,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Context Engineering Kit](https://github.com/NeoLabHQ/context-engineering-kit) - Skills aimed at better agent results through context engineering.
 - [davidondrej/skills](https://github.com/davidondrej/skills) - Personal skills for coding, research and docs.
 - [dotai](https://github.com/udecode/dotai) - Skills and setup for an AI development stack.
+- [Email Marketing Skills](https://github.com/email-marketing-skills-hub/email-marketing-skills) - Standalone skills for ecommerce welcome flows, email campaigns and segmentation.
 - [Emdash Skills](https://github.com/heymegabyte/claude-skills) - Large skill set for building and deploying products.
 - [faf-skills](https://github.com/Wolfe-Jam/faf-skills) - Skills that build and maintain project context files.
 - [garden-skills](https://github.com/ConardLi/garden-skills) - Skills for web design, retrieval and image generation.
