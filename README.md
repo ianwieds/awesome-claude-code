@@ -830,6 +830,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Multi-agent team mode for Claude Code with many ready-made agents and skills.
 - [omnigent](https://github.com/omnigent-ai/omnigent) - Meta-harness that orchestrates Claude Code, Codex and others.
 - [ORCH](https://github.com/oxgeneral/ORCH) - Terminal runtime that runs a team of coding agents on tasks in parallel.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop app for running Claude Code and other coding agents in one project workspace.
 - [Overnight Worker](https://github.com/fullstackcrew-alpha/skill-overnight-worker) - Skill that works through queued tasks overnight.
 - [paco-framework](https://github.com/PenguinAlleyApps/paco-framework) - Markdown-based setup that coordinates several role agents through files.
 - [paseo](https://github.com/getpaseo/paseo) - Self-hosted app for running coding agents from desktop or phone.
