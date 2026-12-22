@@ -1138,6 +1138,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 ## Proxies and model routing
 
 - [9router](https://github.com/decolua/9router) - Routes coding tools to free and paid model providers.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with OpenAI and Anthropic compatible endpoints.
 - [AIRIS MCP Gateway](https://github.com/agiletec-inc/airis-mcp-gateway) - Docker MCP multiplexer that hides many tools behind a few.
 - [castari-proxy](https://github.com/castari/castari-proxy) - Points the Agent SDK and Claude Code at other model providers.
 - [ccNexus](https://github.com/lich0821/ccNexus) - API gateway that rotates endpoints for Claude Code and Codex.
