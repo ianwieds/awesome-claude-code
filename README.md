@@ -1209,6 +1209,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's scanner for risky patterns in agent skills.
 - [SpecLock](https://github.com/sgroy10/speclock) - Action guardrails for agents with hooks and CI checks.
 - [Trail of Bits Security Skills](https://github.com/trailofbits/skills) - Trail of Bits' skills for security research and audits.
+- [vars](https://github.com/helpvarsai-alt/vars) - Local safety guard: snapshots the tree, caps spend or time, restores files, scrubs secrets.
 - [vibe-guard](https://github.com/ofershap/vibe-guard) - Guardrails that catch secrets and insecure patterns in generated code.
 - [vibe-security-skill](https://github.com/raroque/vibe-security-skill) - Audits AI-built apps for common security holes.
 - [vibekit](https://github.com/superagent-ai/vibekit) - SDK for running coding agents in isolated sandboxes.
