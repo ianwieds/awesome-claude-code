@@ -726,6 +726,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) - Imports accounting data into QuickBooks or Xero.
 - [ToolRouter](https://toolrouter.com) - One account for many tools on demand.
 - [WhichModel](https://github.com/Which-Model/whichmodel-mcp) - MCP server that suggests a model by price and task.
+- [Zipline](https://zipline.fast/docs/mcp) - MCP server that reads logs and re-runs jobs on Zipline's GitHub Actions runners.
 
 ## Routines
 
